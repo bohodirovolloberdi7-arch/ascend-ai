@@ -1,0 +1,13 @@
+{
+  "common": { "askAi": "Ask AI", "save": "Save", "cancel": "Cancel" },
+  "dashboard": {
+    "greetingMorning": "Good morning",
+    "greetingDay": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "dayProgress": "Day progress",
+    "todayTasks": "Today's tasks",
+    "nextTask": "Next task",
+    "quickActions": "Quick actions"
+  },
+  "nav": { "home": "Home", "routine": "Routine", "study": "Study", "assistant": "AI", "more": "More" }
+}

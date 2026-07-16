@@ -1,0 +1,13 @@
+{
+  "common": { "askAi": "Спросить AI", "save": "Сохранить", "cancel": "Отмена" },
+  "dashboard": {
+    "greetingMorning": "Доброе утро",
+    "greetingDay": "Добрый день",
+    "greetingEvening": "Добрый вечер",
+    "dayProgress": "Прогресс дня",
+    "todayTasks": "Задачи на сегодня",
+    "nextTask": "Следующая задача",
+    "quickActions": "Быстрые действия"
+  },
+  "nav": { "home": "Главная", "routine": "Режим", "study": "Учеба", "assistant": "AI", "more": "Еще" }
+}

@@ -1,0 +1,13 @@
+{
+  "common": { "askAi": "AI’dan so‘rash", "save": "Saqlash", "cancel": "Bekor qilish" },
+  "dashboard": {
+    "greetingMorning": "Xayrli tong",
+    "greetingDay": "Xayrli kun",
+    "greetingEvening": "Xayrli kech",
+    "dayProgress": "Kun jarayoni",
+    "todayTasks": "Bugungi vazifalar",
+    "nextTask": "Keyingi vazifa",
+    "quickActions": "Tezkor amallar"
+  },
+  "nav": { "home": "Bosh sahifa", "routine": "Tartib", "study": "O‘qish", "assistant": "AI", "more": "Yana" }
+}
